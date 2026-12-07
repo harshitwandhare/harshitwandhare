@@ -1,7 +1,7 @@
 <h1 align="center">Harshit Wandhare</h1>
 
 <p align="center">
-  Software and product engineer. Three years shipping production systems: backend, cloud, web, mobile.<br />
+  Software and product engineer. Nearly three years shipping production systems: backend, cloud, web, mobile.<br />
   M.S. Computer Science, UT Dallas (Intelligent Systems), expected May 2028.
 </p>
 
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <b>Open to Summer 2027 software, product and AI/ML engineering internships</b><br />
+  <b>Open to Summer 2027 software, product, forward deployed and AI/ML engineering internships</b><br />
   Richardson, TX · open to relocation · drawn to forward-deployed engineering, where the
   product work and the customer are the same conversation
 </p>
 
 <p align="center">
-  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/41%20pull%20requests-merged%20into%20AWS%2C%20Google%2C%20Anthropic%2C%20NVIDIA%20%26%20Linux%20Foundation%20repos-8957e5?style=flat-square" alt="41 pull requests merged into upstream repositories" /></a>
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/45%20pull%20requests-merged%20into%20AWS%2C%20Google%2C%20Anthropic%2C%20NVIDIA%20%26%20Linux%20Foundation%20repos-8957e5?style=flat-square" alt="45 pull requests merged into upstream repositories" /></a>
   <a href="https://apps.apple.com/us/app/yosemite-crew/id6756180296"><img src="https://img.shields.io/badge/Shipped%20to%20both%20app%20stores-React%20Native%2C%20empty%20repo%20to%20release-1f6feb?style=flat-square" alt="Mobile app shipped to the App Store and Google Play" /></a>
   <img src="https://img.shields.io/badge/100K%2B-monthly%20users%20served%20at%20Jio-238636?style=flat-square" alt="100K+ monthly users" />
   <img src="https://img.shields.io/badge/A%2A-top%20annual%20rating%20at%20Jio-bb8009?style=flat-square" alt="A* rating" />
@@ -30,8 +30,8 @@ I like owning a system from the schema to the store listing, and I like being cl
 user to know which half of it matters. At Reliance Jio I ran daily scrum for a 30-engineer program
 and solo-owned two of its modules, on products serving 100K+ monthly users. Then I was the engineer
 at a three-person company in Germany, where I built the platform, shipped the mobile app to both
-stores, ran the customer discovery calls, wrote the specs, and hired and onboarded the engineer who
-came after me.
+stores, ran the requirements interviews with the people who would use it, wrote the specs, and hired
+and onboarded the engineer who came after me.
 
 That mix is why forward-deployed and product engineering interest me: sitting with the people using
 the thing, then going and building it. Right now I am deep in agent systems and developer tooling,
@@ -76,17 +76,21 @@ load **~40%** with an Angular 17 SSR migration on EC2.
 
 ## Open source contributions
 
-**41 pull requests merged into other companies' repositories** since August 2026, **35 of them
-into agent frameworks**. Every one is public and checkable.
+**45 pull requests merged into other companies' repositories** since August 2026, **38 of them
+into agent frameworks**. Every one is public and checkable. Counted on 2026-12-07.
 
 | Repository | Owner | Language | Merged |
 | --- | --- | --- | --- |
-| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | AWS | Python | **25** |
-| [google/adk-go](https://github.com/google/adk-go/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Google | Go | **7** |
+| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | AWS | Python | **27** |
+| [google/adk-go](https://github.com/google/adk-go/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Google | Go | **6** |
 | [anthropics/buffa](https://github.com/anthropics/buffa/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Anthropic | Rust | **4** |
-| [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Agent2Agent / Linux Foundation | TypeScript | **3** |
+| [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Agent2Agent / Linux Foundation | TypeScript | **5** |
 | [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **1** |
-| [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **1** |
+| [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **2** |
+
+The adk-go link returns seven, and six is the number I use. [#1488](https://github.com/google/adk-go/pull/1488)
+re-lands [#1394](https://github.com/google/adk-go/pull/1394) on the v1 branch: a second merged pull
+request, not a second piece of work.
 
 The ones I would point at first, because they say what kind of engineer I am more than a count does:
 
@@ -115,8 +119,9 @@ docs says nothing about being safe with a database migration. Every decision lea
 > Windows · format test vectors with an independent Python checker · CodeQL · gitleaks · OpenSSF
 > Scorecard · Apache-2.0
 >
-> **v0.1.0, and early.** The receipt log and CLI are released. The trust engine, verifiers and host
-> adapters are designed and on the roadmap, not built.
+> **v0.3.0, and still early.** The receipt log, the trust engine with its gates, separation of
+> duties, the daemon and the Claude Code hook are released, with a benchmark that measures the
+> trust rules against three baselines. Host adapters beyond the Claude Code hook are on the roadmap.
 
 **[ATLAS](https://github.com/harshitwandhare/atlas-ra)** is a multi-team AI agent system built like
 infrastructure rather than a demo. An orchestrator routes goals to specialist teams and a **Critic
@@ -126,7 +131,7 @@ it compound across runs, and destructive host actions are **approval-gated in co
 Three interchangeable runtimes, Claude Agent SDK, LangGraph and fully-local Ollama, sit behind one
 typed protocol. **[Live dashboard](https://atlas-ra.vercel.app)**
 
-> Python · FastAPI · asyncio · Next.js · WebSocket · SQLite · `mypy --strict` · 83 tests ·
+> Python · FastAPI · asyncio · Next.js · WebSocket · SQLite · `mypy --strict` · 110 tests ·
 > behavioural evals gating CI · MIT
 
 **[Kalki](https://github.com/harshitwandhare/kalki)** turns one prompt into a finished vertical
@@ -148,7 +153,7 @@ all on your own machine with nothing leaving it. Ships a clip-to-track browser e
 CLI, a Next.js UI and a FastAPI backend.
 **[Live demo](https://job-sentinel.vercel.app)** · [docs](https://harshitwandhare.github.io/job-sentinel/)
 
-> Python · FastAPI · Playwright · Next.js · SQLite · `mypy --strict` · 590+ tests ·
+> Python · FastAPI · Playwright · Next.js · SQLite · `mypy --strict` · 990+ tests ·
 > CI gates: CodeQL · OpenSSF Scorecard · gitleaks · pip-audit · license compliance · MIT
 
 **[Portfolio](https://github.com/harshitwandhare/portfolio)** is this site's source. The centrepiece
@@ -171,7 +176,7 @@ Management](https://harshitwandhare.com/papers/social-media-disaster-management.
 
 ## Tech
 
-**Languages:** Python · TypeScript · JavaScript · Java · Go · Rust · C++ · SQL · Bash
+**Languages:** Python · TypeScript · JavaScript · Java · Rust · C++ · SQL · Bash
 **AI/ML:** PyTorch · OpenCV · YOLOv5 and CNNs · LLM agent systems (Claude Agent SDK · LangGraph · Ollama) · RAG · embeddings and vector search · CUDA
 **Backend and data:** FastAPI · Django · Node/Express · Spring Boot · REST · GraphQL · WebSockets · Redis · PostgreSQL · MongoDB · MySQL · SQLite
 **Cloud and infrastructure:** AWS (Cognito · Lambda · S3 · CloudFront · Amplify) · Docker · GitHub Actions · Linux · Turborepo
