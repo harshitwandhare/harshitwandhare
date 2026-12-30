@@ -85,8 +85,8 @@ into agent frameworks**. Every one is public and checkable. Counted on 2026-12-3
 | [google/adk-go](https://github.com/google/adk-go/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Google | Go | **6** |
 | [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Agent2Agent / Linux Foundation | TypeScript | **5** |
 | [anthropics/buffa](https://github.com/anthropics/buffa/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | Anthropic | Rust | **4** |
-| [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **1** |
 | [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **2** |
+| [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+is%3Amerged+author%3Aharshitwandhare) | NVIDIA | Python | **1** |
 
 The adk-go link returns seven, and six is the number I use. [#1488](https://github.com/google/adk-go/pull/1488)
 re-lands [#1394](https://github.com/google/adk-go/pull/1394) on the v1 branch: a second merged pull
